@@ -1,0 +1,12 @@
+# Five-minute demonstration checklist
+- [ ] `.env` configured locally; never screen-share the actual secret.
+- [ ] `GET /health` returns `{"status":"ok"}`.
+- [ ] Frontend connects with the configured API key.
+- [ ] Create session and send a real Gemini prompt.
+- [ ] Reload message history.
+- [ ] Run `curl -N -X POST http://127.0.0.1:8000/chat/stream -H "Content-Type: application/json" -H "x-api-key: YOUR_API_KEY" -d "{\"message\":\"Explain API authentication simply\"}"`.
+- [ ] Show `/usage`.
+- [ ] Show missing-key 401, invalid-key 403, unknown-session 404.
+- [ ] Run `pytest -v --cov=app --cov-report=term-missing`.
+- [ ] Demonstrate tool results and memory summary in Python.
+- [ ] Explain provider-key limitation, retry behavior and cost-estimation caveat.

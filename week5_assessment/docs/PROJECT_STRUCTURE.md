@@ -1,0 +1,11 @@
+# Project structure
+- `app/main.py`: FastAPI routes, SSE endpoint, errors, CORS and usage.
+- `app/providers.py`: Gemini, OpenAI and Anthropic adapters; retry and bounded concurrency.
+- `app/store.py`: SQLite persistence for sessions, messages and usage.
+- `app/security.py`: hashed API-key identity and constant-time key comparison.
+- `app/tools.py`: three schemas, tool execution, parallel rounds and reusable tool loop.
+- `app/memory.py`: conversation state, summary and bounded context.
+- `app/token_utils.py`: tiktoken estimates and sliding window.
+- `app/costs.py`: cost estimation.
+- `tests/`: API, tools, memory and retry tests with mocked LLM.
+- `frontend/`: lightweight browser client.
